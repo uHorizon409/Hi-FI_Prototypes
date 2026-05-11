@@ -1,0 +1,16 @@
+/* LevelUpLife hi-fidelity prototype — design tokens */
+
+:root{
+  --purple-500:#6C47FF;
+  --purple-100:#EDE8FF;
+  --gold-400:#F5A623;
+  --bg-app:#F5F5F7;
+  --surface:#FFFFFF;
+  --text-primary:#1A1A2E;
+  --text-secondary:#8E8E93;
+  --success:#30D158;
+  --danger:#FF453A;
+  --border:#E5E5EA;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
+body{background:var(--bg-app);color:var(--text-primary);}
