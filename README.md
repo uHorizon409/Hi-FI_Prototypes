@@ -1,4 +1,4 @@
-# LevelUpLife — Hi-Fidelity Prototype
+# LevelUpLife Hi-Fidelity Prototype
 
 This repository contains the high-fidelity prototype for the LevelUpLife mobile application, developed as part of the INSY7311 Summative Project at The Independent Institute of Education.
 
